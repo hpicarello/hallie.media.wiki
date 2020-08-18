@@ -9,3 +9,16 @@ Tool for programmers. VCS: Version Control System - Manual-save versions of docu
 
 **Commit**
 A save point.
+
+**DNS**
+Domain Name Services
+
+**CNAME**
+
+**ANAME**
+
+**Domain Registrar**
+
+**ICANN**
+
+**TLD**
